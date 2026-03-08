@@ -1,0 +1,46 @@
+# Build outputs
+/build/
+/bin/
+/dist/
+/out/
+
+# Main local binary
+/omtsndcli_v01
+/omtcli06
+*.out
+*.elf
+
+# Objects and libraries
+*.o
+*.obj
+*.a
+*.la
+*.lo
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Locally copied third-party OMT artifacts
+/libomt.h
+/libomt.so
+/libvmx.so
+/libomtnet.dll
+
+# Logs
+*.log
+
+# Temporary files
+*~
+*.swp
+*.swo
+*.tmp
+*.bak
+
+# IDE / editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
